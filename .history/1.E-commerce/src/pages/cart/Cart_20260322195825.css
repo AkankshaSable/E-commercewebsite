@@ -1,0 +1,16 @@
+.cart{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 40px;
+}
+
+.empty-cart{
+  width: 100%;
+  height: ;
+}
+

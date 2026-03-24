@@ -1,0 +1,16 @@
+import React from "react";
+import image1 from "./assets/image1.jpg"
+function Product(){
+  return(
+    <div className='product'>
+      <img src="" alt=""  />
+      <div className="product-details"></div>
+
+      <span className="name">Samsung Galaxy M14 5G</span>
+      <span className="price">Rs 15000</span>
+      <bu
+
+    </div>
+  )
+}
+export default Product

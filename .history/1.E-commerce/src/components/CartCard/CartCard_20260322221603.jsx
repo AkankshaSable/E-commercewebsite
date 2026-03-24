@@ -1,0 +1,24 @@
+import React from 'react'
+import { RiDeleteBin6Line } from "react-icons/ri";
+
+import image1 from "../../assets/image1.jpg"
+
+import "./CartCard.css"
+
+function CartCard(name,price,image,id){
+  let 
+  return(
+    <div className='CartCard'>
+      <div className="left-card">
+        <img src={image} alt=""/>
+        <div className="name-price">
+        <span>{name}</span>
+        <span>Rs {price}/-</span>
+      </div>
+    </div>
+    <div className='right-card'></div>
+    <button onClick={()}>Remove <RiDeleteBin6Line /></button>
+    </div>
+  )
+}
+export default CartCard

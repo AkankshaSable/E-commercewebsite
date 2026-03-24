@@ -1,0 +1,31 @@
+.CardCard{
+  width: 90%;
+  height: 180px;
+  background-color: aqua;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+
+
+}
+
+.left-card img{
+    max-width: 50%;
+    height: 100%;
+}
+.left-card{
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  row-gap: 20px;
+
+}
+.left-card .name-price{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 20px;
+  
+}

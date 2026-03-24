@@ -1,0 +1,12 @@
+import React from "react";
+import "./Cart.css"
+import CartCard from "../../components/CartCard/CartCard";
+function Cart(){
+   let
+  return(
+    <div  className="Cart">
+      
+    </div>
+  )
+}
+export default Cart

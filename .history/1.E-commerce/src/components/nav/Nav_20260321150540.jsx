@@ -1,0 +1,27 @@
+import React from "react";
+import { FaShopify } from "react-icons/fa";
+
+import { IoSearchSharp } from "react-icons/io5";
+function Nav() {
+  return(
+    <div className ='nav'>
+      <div className="top-nav">
+
+        <div className="logo">
+          <span>V-Shop</span>
+          <FaShopify />
+        </div>
+           <from className='search-box'>
+            <input type="text" placeholder="Serach Items.."/>
+            <button></button>
+           </from>
+        </div>
+ 
+       <div className="bottom-nav">
+
+    </div>
+    </div>
+  )
+}
+
+export default Nav

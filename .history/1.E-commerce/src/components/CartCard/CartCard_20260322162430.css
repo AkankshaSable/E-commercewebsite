@@ -1,0 +1,20 @@
+.CardCard{
+  width: 90%;
+  height: 180px;
+  background-color: aqua;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+
+}
+
+.left-card img{
+    max-width: 50%;
+    height: 100%;
+}
+.left-card{
+  display: flex;
+  align-items: center;
+  
+}

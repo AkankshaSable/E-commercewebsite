@@ -1,0 +1,17 @@
+import React from "react";
+import image1 from "../../assets/image1.jpg"
+import "./Product.css"
+function Product(name,image,price,id){
+  return(
+    <div className='product'>
+      <img src={image} alt=""  />
+      <div className="product-details"></div>
+
+      <span className="name"></span>
+      <span className="price">Rs 15000</span>
+      <button>Add + </button>
+
+    </div>
+  )
+}
+export default Product

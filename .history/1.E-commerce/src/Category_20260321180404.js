@@ -1,0 +1,34 @@
+import elec from "./assets/electronics.png"
+
+import fash from "./assets/fashion.png"
+
+import beauty from "./assets/beauty.jpg"
+
+export const category=[
+  {
+    id:1,
+    name:"Electronics",
+    image:fash
+  },
+  {
+    id:2,
+    name:"Fashion",
+    image:elec
+  },
+  {
+    id:3,
+    name:"Beauty",
+    image:beauty
+  },
+  {
+    id:3,
+    name:"Beauty",
+    image:beauty
+  },
+  {
+    id:4,
+    name:"Home & Ki",
+    image:beauty
+  }
+
+]
